@@ -1,0 +1,668 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adelya Chyngyzova — Portfolio</title>
+<meta name="description" content="Adelya Chyngyzova — content creator, director and cinematographer based in Bishkek & Naryn, Kyrgyzstan.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff6a2b'/%3E%3Ctext x='32' y='42' font-family='Arial Black,Arial,sans-serif' font-weight='900' font-size='26' text-anchor='middle' fill='%230c0b10'%3EAC%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Adelya Chyngyzova — Portfolio">
+<meta property="og:description" content="Content creator, director and cinematographer based in Bishkek & Naryn, Kyrgyzstan.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://adelyasportfolio.netlify.app/">
+<meta property="og:image" content="https://adelyasportfolio.netlify.app/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Adelya Chyngyzova — Content creator, director and cinematographer">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://adelyasportfolio.netlify.app/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script>
+/* =====================================================================
+   ✏️  EDIT HER INFO HERE — everything on the page comes from this block.
+   Images live in the /images folder next to this file.
+   ===================================================================== */
+const DATA = {
+  name: "Adelya Chyngyzova",
+  initials: "AC",
+  roles: ["content creator", "director", "cinematographer", "video editor", "storyteller"],
+  location: "Based in Bishkek & Naryn, Kyrgyzstan",
+  available: true,
+  availableText: "Open to collaborations",
+  tagline: "I tell stories through the lens — music videos, promos and visual media.",
+  email: "adelya.chyngyzovna@gmail.com",
+  photo: "images/adelya-portrait.jpg",
+  heroImage: "images/hero-set.jpg",
+  about: [
+    "I'm a multimedia storyteller with a passion for music videos, cinematography and educational media.",
+    "I work across the full production cycle — directing, camera operation, lighting and audio on set, then editing, color grading and subtitling in post with Premiere Pro, DaVinci Resolve and Photoshop. I love adapting stories for social media and the web, and I'm always looking for the next project to learn from."
+  ],
+  education: { degree: "Communication & Media, B.A.", school: "University of Central Asia, Naryn", years: "2024 — 2029" },
+  languages: ["Kyrgyz — native", "Russian — fluent", "English — fluent"],
+  facts: [
+    { k: "Music videos made", v: 3 },
+    { k: "Promo reels produced", v: 18 },
+    { k: "Media internships", v: 6 },
+    { k: "Languages spoken", v: 3 }
+  ],
+  skills: ["Directing", "Cinematography", "Video Editing", "Color Grading", "Lighting", "Scriptwriting", "Visual Storytelling", "Premiere Pro", "DaVinci Resolve", "Photoshop", "SMM"],
+  projects: [
+    { title: "Naryn Tales", by: "YURTMAN", category: "Music Video", year: 2025, role: "Director & Editor",
+      summary: "A solo music video production — from first shot to final grade.",
+      description: [
+        "The first music video for a developing artist, and a completely solo endeavor: I directed the visual narrative, scouted locations, operated the camera (Sony A7), and handled lighting and audio on set.",
+        "In post I did all the editing, advanced color grading and visual adjustments in Premiere Pro, DaVinci Resolve and Photoshop. Filmed Feb 22, 2025 in Naryn; published on YouTube Apr 3, 2025."
+      ],
+      tags: ["Directing", "Camera", "Lighting", "Editing", "Color grading"],
+      image: "images/naryn-tales.jpg", gallery: ["images/naryn-tales.jpg", "images/naryn-tales-2.jpg"],
+      youtube: "f7hpvkFRjz4" },
+    { title: "Qyal", by: "Bödönö", category: "Music Video", year: 2025, role: "Director & Scriptwriter",
+      summary: "Leading a full crew for an artist from the Curltai label.",
+      description: [
+        "A major independent music video for a young artist from the Curltai music label — my step from solo work to leading a full production team.",
+        "I wrote the official script and ran a three-week pre-production phase: planning, logistics and crew coordination. Filmed Sep 27–28, 2025 in the mountains of Naryn; published Oct 20, 2025."
+      ],
+      tags: ["Directing", "Scriptwriting", "Pre-production", "Team lead"],
+      image: "images/qyal.jpg", gallery: ["images/qyal.jpg", "images/qyal-2.jpg", "images/qyal-3.jpg"],
+      youtube: "e45jCI_PDpY" },
+    { title: "No Light", by: "Muin Mukhtorov", category: "Music Video", year: 2026, role: "Director of Photography",
+      summary: "Night-time cinematography in the snow.",
+      description: [
+        "As Director of Photography and primary camera operator I was responsible for framing, camera movement and on-set lighting to create the film's atmospheric look.",
+        "I worked closely with the director and crew to keep every shot consistent with the creative vision. Filmed Feb 7–8, 2026 in Naryn after two weeks of pre-production; published Feb 20, 2026."
+      ],
+      tags: ["Cinematography", "Lighting", "Camera operation"],
+      image: "images/no-light.jpg", gallery: ["images/no-light.jpg", "images/no-light-2.jpg", "images/no-light-3.jpg", "images/no-light-4.jpg"],
+      youtube: "90FfcObKxfg" },
+    { title: "Reels for Promos", by: "Rocket Group", category: "Social Media", year: 2026, role: "Creative & Events",
+      summary: "12 short-form promo reels for a summer city camp.",
+      description: [
+        "As Creative and Events Assistant at Rocket Group I produced 12 Reels-style promotional videos to build hype for their summer city camp.",
+        "I wrote the scripts and creative concepts for each reel, cast and coordinated the actors, and edited everything in Premiere Pro, DaVinci Resolve and Photoshop."
+      ],
+      tags: ["Reels", "Scriptwriting", "Casting", "Editing"],
+      image: "images/reels.jpg",
+      // Instagram reels: the id is the part after /reel/ in the link
+      reels: [
+        { id: "DYT7zqgggar", label: "Jas · Part 1" },
+        { id: "DYT7p4LgJKR", label: "Jas · Part 2" },
+        { id: "DXrgtp7DUSs", label: "Medina" },
+        { id: "DYJ_gRQNVVT", label: "Azima" }
+      ] },
+    { title: "4Life Naryn", by: "UCA / Tenir Too", category: "Social Media", year: 2026, role: "Media Production Intern",
+      summary: "Fitness promo reels that grew the audience by 500+ in a month.",
+      description: [
+        "During my Tenir Too internship I worked with 4Life, the first women's fitness studio in Naryn, to tell its story on Instagram — promotional videos about fitness, physical activity and healthy lifestyles.",
+        "I planned the content, filmed and interviewed on site, and edited every reel for social media. In one month of collaboration the account grew by more than 500 followers."
+      ],
+      tags: ["Reels", "Content planning", "Filming", "Editing", "SMM"],
+      image: "images/4life.webp", imagePos: "center 6%",
+      reels: [
+        { id: "Dfhmw2HoNmM", label: "4Life Naryn reel 1" },
+        { id: "DfTnN8nIUSL", label: "4Life Naryn reel 2" },
+        { id: "DexyV8_oMd1", label: "4Life Naryn reel 3" },
+        { id: "DewQxPjolpd", label: "4Life Naryn reel 4" },
+        { id: "DegVIktI9un", label: "4Life Naryn reel 5" },
+        { id: "DeZYc0GoctW", label: "4Life Naryn reel 6" }
+      ] },
+    { title: "Media Kyial", by: "IDEA Central Asia · UNESCO · EU", category: "Social Impact", year: 2026, role: "Guest Speaker & Mentor",
+      summary: "Teaching filmmaking & media literacy to school students in Naryn.",
+      description: [
+        "Media Kyial is a media literacy initiative for school students in the Naryn region, supported by IDEA Central Asia, UNESCO Almaty and the European Union. I joined as a guest speaker and mentor to share my hands-on experience in video production.",
+        "We went from theory to practice: the basic shot sizes and camera angles, composition rules, camera movement and lighting, visual storytelling and the Hero's Journey, and the exposure triangle — ISO, aperture and shutter speed — on a professional camera.",
+        "Watching the students pick up complex ideas so fast and start making their own media was the best part — teaching them not just how to shoot, but how to think critically about media."
+      ],
+      tags: ["Mentoring", "Filmmaking basics", "Media literacy", "Public speaking"],
+      image: "images/media-kyial.png", gallery: ["images/media-kyial.png", "images/media-kyial-2.webp", "images/media-kyial-3.webp"] },
+    { title: "Digital Shield", by: "GIZ Summer Camp", category: "Social Impact", year: 2026, role: "Founder & Team Lead",
+      summary: "Media literacy & cyberbullying trainings for Naryn schools.",
+      description: [
+        "An educational project on cyberbullying and media literacy, built during GIZ's project-based learning camp. I proposed the core idea of reaching elderly people in remote areas of the Naryn region.",
+        "I led the media coverage — reporting photos and videos of the training sessions — and helped research and design the content for trainings with schoolteachers."
+      ],
+      tags: ["Leadership", "Media literacy", "Photo & video"],
+      image: "images/digital-shield.webp", gallery: ["images/digital-shield.webp", "images/digital-shield-2.webp", "images/digital-shield-3.webp"] },
+    { title: "DreamJob", by: "Technovation Girls", category: "Social Impact", year: 2023, role: "Founder & Team Lead",
+      summary: "A career-guidance app concept for teenagers.",
+      description: [
+        "I founded and led the Aikol team to build DreamJob, a mobile career-guidance app for teens.",
+        "We prototyped in Thunkable and MIT App Inventor, designed UI concepts in Figma, and did market research, competitor analysis and basic financial planning."
+      ],
+      tags: ["Product", "Figma", "Entrepreneurship"],
+      image: "images/dreamjob.webp", gallery: ["images/dreamjob.webp", "images/dreamjob-2.webp", "images/dreamjob-3.webp"] }
+  ],
+  jobs: [
+    // work: "<project title>" adds a "See the work" button that opens that project.
+    // group: "also" moves a role to the smaller "Also" list at the bottom.
+    { role: "Film Events & Programming Organizer", company: "Naryn Film Collective · Naryn", period: "2026 — Now",
+      link: "https://www.instagram.com/narynfilm.collective/",
+      description: "Organizing themed film screenings and audience discussions for a student-led initiative bringing cinema to Naryn." },
+    { role: "Guest Speaker & Mentor", company: "Media Kyial — IDEA Central Asia, UNESCO Almaty & EU · Naryn", period: "2026",
+      description: "Taught a hands-on filmmaking workshop on shot sizes, composition, lighting and the exposure triangle to school students.",
+      work: "Media Kyial" },
+    { role: "Video Content Creator", company: "UCA Co-op / Rocket Group · Naryn", period: "Oct — Dec 2026",
+      description: "Filming and planning promotional videos for the University of Central Asia." },
+    { role: "Media Production Intern", company: "UCA / Tenir Too", period: "Oct — Nov 2026",
+      description: "Produced photo and video content for local small businesses — grew 4Life Naryn's Instagram by 500+ followers in one month.",
+      work: "4Life Naryn" },
+    { role: "SMM Specialist", company: "Rocket Group / Akademiya Rannego Razvitiya · Bishkek", period: "May — Jul 2026",
+      description: "Shot, edited and published 8 video stories a day for the academy's Instagram." },
+    { role: "Creative & Events Assistant", company: "UCA Co-op / Rocket Group · Remote", period: "Apr — May 2026",
+      description: "Wrote, cast, shot and edited 12 promo reels for a summer camp.",
+      work: "Reels for Promos" },
+    { role: "Translator / DoP Assistant", company: "Nomad 2025 International Film Festival · Naryn", period: "Sep 2025",
+      description: "Filmed the festival's closing ceremony and translated between English, Kyrgyz and Russian." },
+    { role: "Camp Counselor", company: "Rocket Group / Akademiya Rannego Razvitiya · Bishkek", period: "May — Jul 2026",
+      description: "Taught English, Scratch and logic to kids.", group: "also" },
+    { role: "Volunteer English Tutor", company: "UCA Co-op / Batken Library House", period: "Jun — Aug 2025",
+      description: "Community service teaching project in Batken.", group: "also" },
+    { role: "English Tutor", company: "Pro English · Remote", period: "Jun — Jul 2025",
+      description: "Taught English to students of all levels.", group: "also" }
+  ],
+  socials: [
+    { label: "WhatsApp", url: "https://wa.me/996502777004" },
+    { label: "Instagram", url: "https://www.instagram.com/yourbestieadele/" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/adelya-chyngyzova-83a89938a" }
+  ]
+};
+</script>
+<style>
+:root{
+  --bg:#0c0b10; --bg2:#15131c; --fg:#f3f0ea; --muted:#9a96a6; --line:rgba(255,255,255,.1);
+  --accent:#ff6a2b; --accent2:#ffd23f; --card:#1a1822;
+}
+:root[data-theme="light"]{
+  --bg:#f4efe6; --bg2:#ebe4d7; --fg:#15131c; --muted:#6c6878; --line:rgba(0,0,0,.12);
+  --accent:#f0501a; --accent2:#ffc300; --card:#fffaf2;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{background:var(--bg);color:var(--fg);font-family:Inter,system-ui,sans-serif;line-height:1.6;overflow-x:hidden;transition:background .5s,color .5s}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+::selection{background:var(--accent);color:#fff}
+.display{font-family:Syne,sans-serif;letter-spacing:-.03em;line-height:.92}
+
+/* film grain */
+body::after{content:"";position:fixed;inset:-50%;pointer-events:none;z-index:100;opacity:.07;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation:grain 1s steps(4) infinite}
+@keyframes grain{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
+
+/* loader: camera viewfinder */
+#loader{position:fixed;inset:0;background:#0c0b10;color:#f3f0ea;z-index:200;display:grid;place-items:center;transition:transform 1s cubic-bezier(.8,0,.2,1)}
+#loader.done{transform:translateY(-100%)}
+#loader .vf{position:absolute;inset:6vmin;border:0 solid transparent}
+#loader .vf i{position:absolute;width:40px;height:40px;border-color:#f3f0ea;border-style:solid}
+#loader .vf i:nth-child(1){top:0;left:0;border-width:2px 0 0 2px}
+#loader .vf i:nth-child(2){top:0;right:0;border-width:2px 2px 0 0}
+#loader .vf i:nth-child(3){bottom:0;left:0;border-width:0 0 2px 2px}
+#loader .vf i:nth-child(4){bottom:0;right:0;border-width:0 2px 2px 0}
+#loader .rec{position:absolute;top:calc(6vmin + 1rem);left:calc(6vmin + 1.2rem);font-weight:600;letter-spacing:.1em;display:flex;align-items:center;gap:.5rem}
+#loader .rec::before{content:"";width:12px;height:12px;border-radius:50%;background:#ff2d2d;animation:blink 1s steps(1) infinite}
+#loader span{font-family:Syne;font-weight:800;font-size:clamp(3rem,12vw,9rem)}
+#loader small{position:absolute;bottom:calc(6vmin + 1rem);font-family:Syne;font-weight:700;letter-spacing:.1em;font-variant-numeric:tabular-nums}
+
+/* cursor */
+.cursor,.cursor-dot{position:fixed;top:0;left:0;pointer-events:none;z-index:150;border-radius:50%;mix-blend-mode:difference}
+.cursor{width:38px;height:38px;border:1.5px solid #fff;transition:width .3s,height .3s,background .3s;display:grid;place-items:center;font-size:.7rem;font-weight:700;color:#000}
+.cursor.big{width:90px;height:90px;background:#fff}
+.cursor-dot{width:6px;height:6px;background:#fff}
+@media (hover:none){.cursor,.cursor-dot{display:none}}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:1.2rem clamp(1rem,4vw,3rem);mix-blend-mode:difference;color:#fff}
+nav .logo{font-family:Syne;font-weight:800;font-size:1.3rem}
+nav ul{display:flex;gap:2rem;list-style:none;font-size:.9rem;align-items:center}
+nav ul a{position:relative}
+nav ul a::after{content:"";position:absolute;left:0;bottom:-3px;height:1px;width:0;background:currentColor;transition:width .3s}
+nav ul a:hover::after{width:100%}
+#themeBtn{background:none;border:1px solid #fff;color:#fff;border-radius:99px;padding:.35rem .8rem;font:inherit;font-size:.8rem;cursor:pointer}
+@media (max-width:700px){nav ul li.hide-sm{display:none}nav ul{gap:1rem}}
+
+/* hero */
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:7rem clamp(1rem,4vw,3rem) 3rem;position:relative;overflow:hidden}
+.hero-img{position:absolute;inset:0;background-size:cover;background-position:center 70%;opacity:.22;filter:grayscale(.3);animation:kenburns 30s ease-in-out infinite alternate}
+:root[data-theme="light"] .hero-img{opacity:.16}
+.hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--bg) 5%,transparent 60%,var(--bg))}
+@keyframes kenburns{to{transform:scale(1.15) translate(-2%,-2%)}}
+.blob{position:absolute;width:55vmax;height:55vmax;border-radius:50%;filter:blur(90px);opacity:.45;pointer-events:none;
+  background:conic-gradient(from 0deg,var(--accent),var(--accent2),#c2185b,var(--accent));animation:spin 18s linear infinite;top:-20vmax;right:-15vmax}
+.blob.b2{width:35vmax;height:35vmax;top:auto;bottom:-15vmax;left:-10vmax;right:auto;opacity:.3;animation-duration:25s;animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero-top{position:relative;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:2rem;color:var(--muted);font-size:.95rem}
+.badge{display:inline-flex;align-items:center;gap:.5rem;border:1px solid var(--line);padding:.35rem .9rem;border-radius:99px;color:var(--fg);backdrop-filter:blur(10px)}
+.badge i{width:8px;height:8px;border-radius:50%;background:#3dff8b;box-shadow:0 0 0 0 #3dff8b;animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px transparent}}
+.hero h1{position:relative;font-weight:800;text-transform:uppercase;font-size:clamp(3rem,12vw,13rem)}
+.hero h1 .line{display:block;overflow:hidden;white-space:nowrap}
+.hero h1 .ch{display:inline-block;transform:translateY(110%);transition:transform 1s cubic-bezier(.2,.8,.2,1),color .3s}
+.hero h1 .ch:hover{color:var(--accent)}
+.hero.show h1 .ch{transform:none}
+.hero h1 .outline{-webkit-text-stroke:2px var(--fg);color:transparent}
+.hero-bottom{position:relative;display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;margin-top:2.5rem;align-items:end}
+.hero-bottom p{font-size:clamp(1.1rem,2vw,1.5rem);max-width:32ch}
+.role{font-family:Syne;font-size:clamp(1.4rem,3vw,2.4rem);text-align:right}
+.role em{font-style:normal;color:var(--accent)}
+.role em::after{content:"|";animation:blink 1s steps(1) infinite;color:var(--fg)}
+@keyframes blink{50%{opacity:0}}
+@media (max-width:700px){.hero-bottom{grid-template-columns:1fr}.role{text-align:left}}
+
+/* marquee */
+.marquee{border-block:1px solid var(--line);overflow:hidden;padding:1.3rem 0;background:var(--accent);color:#0c0b10;transform:rotate(-2deg);margin:3rem -2vw;width:104vw}
+.marquee .track{display:flex;width:max-content;animation:scroll 40s linear infinite}
+.marquee span{font-family:Syne;font-weight:800;font-size:clamp(1.5rem,4vw,3rem);text-transform:uppercase;padding:0 1.5rem;white-space:nowrap}
+.marquee span::after{content:"●";margin-left:3rem;font-size:.6em;vertical-align:middle}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:7rem clamp(1rem,4vw,3rem)}
+.label{display:flex;align-items:center;gap:.8rem;font-size:.85rem;text-transform:uppercase;letter-spacing:.15em;color:var(--muted);margin-bottom:2.5rem}
+.label::before{content:"";width:40px;height:1px;background:var(--accent)}
+h2{font-size:clamp(2.8rem,8vw,7rem);font-weight:800;margin-bottom:3rem}
+h2 span{color:var(--accent)}
+.reveal{opacity:0;transform:translateY(50px);transition:opacity 1s,transform 1s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,6vw,6rem);align-items:start}
+.portrait{aspect-ratio:4/5;border-radius:24px;overflow:hidden;position:relative;background:linear-gradient(135deg,var(--accent),#c2185b 60%,var(--accent2));display:grid;place-items:center;transform:rotate(-3deg);transition:transform .6s}
+.portrait:hover{transform:rotate(0) scale(1.02)}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.portrait .ini{font-family:Syne;font-weight:800;font-size:clamp(5rem,14vw,11rem);color:rgba(255,255,255,.92);mix-blend-mode:overlay}
+.sticker{position:absolute;bottom:-18px;right:-18px;width:120px;height:120px;border-radius:50%;background:var(--accent2);color:#0c0b10;display:grid;place-items:center;font-family:Syne;font-weight:700;font-size:.75rem;text-align:center;line-height:1.3;animation:spin 12s linear infinite}
+.about-wrap{position:relative}
+.about p{font-size:clamp(1.05rem,1.6vw,1.3rem);margin-bottom:1.3rem;color:var(--fg)}
+.about p:first-of-type{font-size:clamp(1.4rem,2.4vw,2rem);font-family:Syne;line-height:1.25}
+.edu{display:flex;gap:.8rem;align-items:flex-start;padding:1rem 1.2rem;border:1px solid var(--line);border-radius:14px;margin-top:.5rem}
+.edu{align-items:center}
+.edu-logo{width:54px;height:auto;flex:none}
+#edu{display:flex;flex-direction:column;gap:.15rem;min-width:0}
+#edu strong{font-family:Syne;font-weight:700;font-size:1.1rem;line-height:1.3}
+.edu-sub{display:flex;flex-wrap:wrap;column-gap:.8rem;color:var(--muted);font-size:.95rem}
+.edu-years{white-space:nowrap;color:var(--accent);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1rem}
+.chips span{border:1px solid var(--line);border-radius:99px;padding:.3rem .9rem;font-size:.85rem;color:var(--muted)}
+.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin-top:2rem}
+.facts div{background:var(--bg);padding:1.5rem}
+.facts b{display:block;font-family:Syne;font-size:clamp(2rem,4vw,3rem);color:var(--accent);line-height:1}
+.facts small{color:var(--muted)}
+@media (max-width:800px){.about{grid-template-columns:1fr}.portrait{max-width:380px}}
+
+/* work */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:2.5rem}
+.filters button{background:none;border:1px solid var(--line);color:var(--fg);padding:.55rem 1.2rem;border-radius:99px;font:inherit;cursor:pointer;transition:.3s}
+.filters button.on,.filters button:hover{background:var(--fg);color:var(--bg)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:1.5rem}
+.card{position:relative;border-radius:22px;overflow:hidden;background:var(--card);cursor:pointer;transform-style:preserve-3d;transition:transform .2s ease-out,opacity .4s}
+.card.hidden{display:none}
+.card .art{aspect-ratio:4/3;position:relative;overflow:hidden;background:#000}
+.card .art .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1),filter .6s}
+.card .art img.bg{filter:saturate(.85);object-position:center 40%}
+.card:hover .art .bg{transform:scale(1.08);filter:saturate(1.1)}
+.card .art::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.45),transparent 50%);pointer-events:none}
+.card .art .num{position:absolute;top:1rem;left:1.2rem;font-family:Syne;font-weight:800;font-size:4.5rem;color:rgba(255,255,255,.9);mix-blend-mode:overlay;line-height:1;z-index:1}
+.card .art .go{position:absolute;right:1rem;bottom:1rem;z-index:2;width:58px;height:58px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:1.2rem;transform:scale(0) rotate(-45deg);transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.card:hover .go{transform:scale(1) rotate(0)}
+@media (hover:none){.card .go{transform:scale(.8)}}
+.card .info{padding:1.3rem 1.4rem 1.5rem}
+.card .meta{display:flex;justify-content:space-between;font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.card h3{font-family:Syne;font-size:1.6rem;margin:.3rem 0 .1rem}
+.card .by{font-size:.9rem;margin-bottom:.4rem}
+.card .by b{color:var(--accent);font-weight:600}
+.card p{color:var(--muted);font-size:.95rem}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:120;display:grid;place-items:center;padding:1rem;background:rgba(0,0,0,.7);backdrop-filter:blur(8px);opacity:0;pointer-events:none;transition:opacity .4s}
+.modal.open{opacity:1;pointer-events:auto}
+.modal .box{position:relative;background:var(--bg2);border-radius:26px;max-width:880px;width:100%;max-height:92vh;overflow:auto;transform:translateY(40px) scale(.96);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.modal.open .box{transform:none}
+.modal .media{aspect-ratio:16/9;position:relative;background:#000}
+.modal .media iframe,.modal .media img{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.modal .media.reels{aspect-ratio:auto;background:var(--bg);display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:1rem;padding:4.5rem 1.2rem 1.2rem}
+.modal .media.reels figure{position:relative;border-radius:14px;overflow:hidden;background:#fff}
+.modal .media.reels iframe{position:static;width:100%;height:700px;border:0;display:block}.modal .content{padding:2rem}
+.modal h3{font-family:Syne;font-size:clamp(2rem,5vw,3rem);line-height:1;margin:.4rem 0 .4rem}
+.modal .by{margin-bottom:1rem}
+.modal .by b{color:var(--accent)}
+.modal .desc p{margin-bottom:.8rem;color:var(--fg);opacity:.85}
+.gallery{display:flex;gap:.6rem;overflow-x:auto;margin:1.2rem 0;padding-bottom:.3rem}
+.gallery img{height:120px;width:auto;border-radius:10px;cursor:pointer;opacity:.7;transition:opacity .3s,transform .3s;flex:none}
+.gallery img:hover,.gallery img.on{opacity:1;transform:translateY(-3px)}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0}
+.tags span{border:1px solid var(--line);border-radius:99px;padding:.25rem .8rem;font-size:.8rem}
+.close{position:absolute;top:1rem;right:1rem;z-index:3;width:44px;height:44px;border-radius:50%;border:none;background:var(--bg);color:var(--fg);font-size:1.3rem;cursor:pointer}
+.btn{display:inline-flex;align-items:center;gap:.5rem;background:var(--accent);color:#fff;padding:.8rem 1.5rem;border-radius:99px;font-weight:600;transition:transform .3s}
+.btn:hover{transform:translateY(-3px)}
+
+/* experience */
+.jobs{border-top:1px solid var(--line)}
+.job{display:grid;grid-template-columns:1fr 1.4fr auto;gap:2rem;padding:2rem 0;border-bottom:1px solid var(--line);position:relative;align-items:baseline;transition:padding .4s}
+.job::before{content:"";position:absolute;inset:0;background:var(--accent);transform:scaleY(0);transform-origin:bottom;transition:transform .5s cubic-bezier(.2,.8,.2,1);z-index:-1;border-radius:6px}
+.job:hover{padding-inline:1.5rem;color:#0c0b10}
+.job:hover::before{transform:scaleY(1)}
+.job:hover .muted{color:#0c0b10}
+.job h3{font-family:Syne;font-size:clamp(1.4rem,3vw,2.2rem);line-height:1.1}
+.job .co{font-weight:600;margin-bottom:.3rem}
+.co-link{border-bottom:1px solid currentColor;transition:color .3s}
+.co-link:hover{color:var(--accent)}
+.job:hover .co-link:hover{color:#fff}
+.muted{color:var(--muted);transition:color .3s}
+.job .period{font-family:Syne;font-weight:700;white-space:nowrap}
+@media (max-width:800px){.job{grid-template-columns:1fr;gap:.5rem}}
+.see-work{margin-top:.8rem;background:none;border:1px solid var(--accent);color:var(--accent);border-radius:99px;padding:.4rem 1rem;font:inherit;font-size:.85rem;font-weight:600;cursor:pointer;transition:background .3s,color .3s,border-color .3s}
+.see-work:hover{background:var(--accent);color:#fff}
+.job:hover .see-work{border-color:#0c0b10;color:#0c0b10}
+.job:hover .see-work:hover{background:#0c0b10;color:#fff}
+.also{margin-top:3.5rem}
+.also h4{font-size:.85rem;text-transform:uppercase;letter-spacing:.15em;color:var(--muted);font-weight:500;margin-bottom:.6rem}
+.also-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr) auto;gap:1.5rem;padding:.9rem 0;border-bottom:1px solid var(--line);font-size:.95rem;align-items:baseline}
+.also-role{font-weight:600}
+.also-period{color:var(--muted);white-space:nowrap;font-size:.85rem}
+@media (max-width:800px){.also-row{grid-template-columns:1fr;gap:.2rem}}
+
+/* contact */
+.contact{text-align:center;padding-block:9rem 4rem;position:relative;overflow:hidden}
+.contact-img{position:absolute;inset:0;background-size:cover;background-position:center;opacity:.12;filter:grayscale(1)}
+.contact .big{position:relative;font-size:clamp(3rem,13vw,12rem);font-weight:800;text-transform:uppercase;display:block}
+.contact .big .ch{display:inline-block;transition:transform .4s cubic-bezier(.2,.8,.2,1),color .3s}
+.contact .big:hover .ch{transform:translateY(-8%);color:var(--accent)}
+.mail{position:relative;display:inline-block;margin-top:2rem;font-size:clamp(1rem,3vw,2rem);border-bottom:2px solid var(--accent);padding-bottom:.2rem;word-break:break-all}
+.socials{position:relative;display:flex;justify-content:center;flex-wrap:wrap;gap:.8rem;margin-top:3rem}
+.socials a{border:1px solid var(--line);border-radius:99px;padding:.7rem 1.4rem;transition:.3s;backdrop-filter:blur(6px)}
+.socials a:hover{background:var(--accent2);color:#0c0b10;border-color:transparent;transform:translateY(-4px) rotate(-3deg)}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:2rem clamp(1rem,4vw,3rem);border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.hero h1 .ch{transform:none}}
+</style>
+</head>
+<body>
+<div id="loader"><div class="vf"><i></i><i></i><i></i><i></i></div><div class="rec">REC</div><span id="loaderName"></span><small id="loaderTc">00:00:00:00</small></div>
+<div class="cursor"></div><div class="cursor-dot"></div>
+
+<nav>
+  <a href="#top" class="logo" id="navLogo"></a>
+  <ul>
+    <li class="hide-sm"><a href="#about">About</a></li>
+    <li><a href="#work">Work</a></li>
+    <li class="hide-sm"><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><button id="themeBtn" aria-label="Toggle light and dark theme">☾ / ☀</button></li>
+  </ul>
+</nav>
+
+<header class="hero" id="top">
+  <div class="hero-img" id="heroImg"></div>
+  <div class="blob"></div><div class="blob b2"></div>
+  <div class="hero-top">
+    <span class="badge" id="badge"><i></i><span id="badgeText"></span></span>
+    <span id="location"></span>
+  </div>
+  <h1 class="display" id="heroName"></h1>
+  <div class="hero-bottom">
+    <p id="tagline"></p>
+    <div class="role">Creative <em id="roleWord"></em></div>
+  </div>
+</header>
+
+<div class="marquee"><div class="track" id="marquee"></div></div>
+
+<section id="about">
+  <div class="label">01 — About</div>
+  <div class="about">
+    <div class="about-wrap reveal">
+      <div class="portrait" id="portrait"></div>
+      <div class="sticker">● REC<br>HELLO,<br>I'M ADELYA</div>
+    </div>
+    <div class="reveal">
+      <div id="aboutText"></div>
+      <div class="edu"><img class="edu-logo" src="images/uca-logo.png" alt="University of Central Asia logo" width="54" height="54"><span id="edu"></span></div>
+      <div class="chips" id="langs"></div>
+      <div class="facts" id="facts"></div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="label">02 — Selected work</div>
+  <h2 class="display reveal">Stories I've <span>shot</span></h2>
+  <div class="filters" id="filters"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="experience">
+  <div class="label">03 — Experience</div>
+  <h2 class="display reveal">Where I've <span>been</span></h2>
+  <div class="jobs" id="jobs"></div>
+  <div class="also reveal" id="jobsAlso"></div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="contact-img" style="background-image:url(images/clapper.jpg)"></div>
+  <div class="label" style="justify-content:center;position:relative">04 — Contact</div>
+  <a href="#" class="big display" id="bigCta"></a>
+  <a href="#" class="mail" id="mail"></a>
+  <div class="socials" id="socials"></div>
+</section>
+
+<footer><span id="copy"></span><a href="#top">Back to top ↑</a></footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="box">
+    <button class="close" id="mClose" aria-label="Close">✕</button>
+    <div class="media" id="mMedia"></div>
+    <div class="content">
+      <div class="meta muted" id="mMeta"></div>
+      <h3 id="mTitle"></h3>
+      <div class="by" id="mBy"></div>
+      <div class="desc" id="mDesc"></div>
+      <div class="gallery" id="mGallery"></div>
+      <div class="tags" id="mTags"></div>
+      <a class="btn" id="mLink" target="_blank" rel="noopener">Watch on YouTube ↗</a>
+    </div>
+  </div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const splitChars = t => [...t].map(c => `<span class="ch">${c === ' ' ? '&nbsp;' : esc(c)}</span>`).join('');
+
+/* ---- fill content ---- */
+$('#navLogo').textContent = DATA.initials + '.';
+$('#loaderName').textContent = DATA.name.split(' ')[0].toUpperCase();
+$('#location').textContent = DATA.location;
+$('#tagline').textContent = DATA.tagline;
+$('#badgeText').textContent = DATA.availableText;
+if (!DATA.available) $('#badge').style.display = 'none';
+if (DATA.heroImage) $('#heroImg').style.backgroundImage = `url(${DATA.heroImage})`;
+const [first, ...rest] = DATA.name.split(' ');
+$('#heroName').innerHTML = `<span class="line">${splitChars(first)}</span><span class="line outline">${splitChars(rest.join(' '))}</span>`;
+document.querySelectorAll('#heroName .ch').forEach((c, i) => c.style.transitionDelay = (i * 0.035) + 's');
+function fitName() {
+  const h1 = $('#heroName'); h1.style.fontSize = '100px';
+  const widest = Math.max(...[...h1.querySelectorAll('.line')].map(l => [...l.children].reduce((w, c) => w + c.offsetWidth, 0)));
+  const avail = h1.parentElement.clientWidth - parseFloat(getComputedStyle(h1.parentElement).paddingLeft) * 2;
+  h1.style.fontSize = Math.min(220, 100 * avail / widest * 0.98) + 'px';
+}
+document.fonts.ready.then(fitName); addEventListener('resize', fitName);
+
+$('#marquee').innerHTML = [...DATA.skills, ...DATA.skills].map(s => `<span>${esc(s)}</span>`).join('');
+$('#portrait').innerHTML = DATA.photo ? `<img src="${esc(DATA.photo)}" alt="${esc(DATA.name)}">` : `<span class="ini">${esc(DATA.initials)}</span>`;
+$('#aboutText').innerHTML = DATA.about.map(p => `<p>${esc(p)}</p>`).join('');
+$('#edu').innerHTML = `<strong>${esc(DATA.education.degree)}</strong><span class="edu-sub"><span>${esc(DATA.education.school)}</span><span class="edu-years">${esc(DATA.education.years)}</span></span>`;
+$('#langs').innerHTML = DATA.languages.map(l => `<span>${esc(l)}</span>`).join('');
+$('#facts').innerHTML = DATA.facts.map(f => `<div><b data-count="${f.v}">0</b><small>${esc(f.k)}</small></div>`).join('');
+
+/* projects */
+const cats = ['All', ...new Set(DATA.projects.map(p => p.category))];
+$('#filters').innerHTML = cats.map((c, i) => `<button class="${i ? '' : 'on'}" data-cat="${esc(c)}">${esc(c)}</button>`).join('');
+const gradient = p => `background:radial-gradient(circle at 25% 30%, ${p.colors[1]}, transparent 55%), radial-gradient(circle at 80% 80%, ${p.colors[0]}, transparent 60%), linear-gradient(135deg, ${p.colors[0]}, ${p.colors[1]})`;
+const shapes = seed => {
+  let r = seed * 9301 + 49297; const rnd = () => (r = (r * 9301 + 49297) % 233280) / 233280;
+  let s = '';
+  for (let i = 0; i < 6; i++) {
+    const x = rnd() * 100, y = rnd() * 75, size = 8 + rnd() * 28, t = Math.floor(rnd() * 3);
+    const col = i % 2 ? 'rgba(255,255,255,.35)' : 'rgba(0,0,0,.18)';
+    s += t === 0 ? `<circle cx="${x}" cy="${y}" r="${size / 2}" fill="${col}"/>`
+       : t === 1 ? `<rect x="${x}" y="${y}" width="${size}" height="${size}" rx="4" fill="${col}" transform="rotate(${rnd() * 90} ${x} ${y})"/>`
+       : `<path d="M${x} ${y} q ${size} ${-size} ${size * 2} 0" stroke="${col}" stroke-width="3" fill="none"/>`;
+  }
+  return `<svg viewBox="0 0 100 75" preserveAspectRatio="xMidYMid slice" style="position:absolute;inset:0;width:100%;height:100%">${s}</svg>`;
+};
+const cover = (p, i) => p.image
+  ? `<img class="bg" src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy"${p.imagePos ? ` style="object-position:${esc(p.imagePos)}"` : ''}>`
+  : `<div class="bg" style="${gradient(p)}">${shapes(i + 3)}</div>`;
+$('#grid').innerHTML = DATA.projects.map((p, i) => `
+  <article class="card reveal" data-i="${i}" data-cat="${esc(p.category)}" tabindex="0">
+    <div class="art">${cover(p, i)}
+      <span class="num">${String(i + 1).padStart(2, '0')}</span><span class="go">${p.youtube || p.reels ? '▶' : '↗'}</span></div>
+    <div class="info"><div class="meta"><span>${esc(p.category)}</span><span>${p.year}</span></div>
+      <h3>${esc(p.title)}</h3><div class="by">${esc(p.by)} · <b>${esc(p.role)}</b></div><p>${esc(p.summary)}</p></div>
+  </article>`).join('');
+
+const company = j => j.link ? `<a href="${esc(j.link)}" target="_blank" rel="noopener" class="co-link">${esc(j.company)} ↗</a>` : esc(j.company);
+const workIndex = title => DATA.projects.findIndex(p => p.title === title);
+$('#jobs').innerHTML = DATA.jobs.filter(j => j.group !== 'also').map(j => `
+  <div class="job reveal"><h3>${esc(j.role)}</h3>
+    <div><div class="co">${company(j)}</div><div class="muted">${esc(j.description)}</div>
+      ${j.work && workIndex(j.work) >= 0 ? `<button class="see-work" data-work="${workIndex(j.work)}">See the work →</button>` : ''}</div>
+    <div class="period">${esc(j.period)}</div></div>`).join('');
+const also = DATA.jobs.filter(j => j.group === 'also');
+$('#jobsAlso').style.display = also.length ? '' : 'none';
+$('#jobsAlso').innerHTML = `<h4>Also</h4>` + also.map(j => `
+  <div class="also-row"><span class="also-role">${esc(j.role)}</span><span class="muted">${company(j)} — ${esc(j.description)}</span><span class="also-period">${esc(j.period)}</span></div>`).join('');
+$('#jobs').addEventListener('click', e => {
+  const b = e.target.closest('.see-work'); if (!b) return;
+  openModal(DATA.projects[+b.dataset.work], +b.dataset.work);
+});
+
+$('#bigCta').innerHTML = "Let's create".split(' ').map(w => `<span style="white-space:nowrap">${splitChars(w)}</span>`).join(' ');
+document.querySelectorAll('#bigCta .ch').forEach((c, i) => c.style.transitionDelay = (i * 0.025) + 's');
+$('#bigCta').href = $('#mail').href = 'mailto:' + DATA.email;
+$('#mail').textContent = DATA.email;
+$('#socials').innerHTML = DATA.socials.map(s => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`).join('');
+$('#copy').textContent = `© ${new Date().getFullYear()} ${DATA.name}. Shot in Kyrgyzstan.`;
+
+/* ---- loader (timecode) ---- */
+const t0 = Date.now(), LOAD_MS = 1300;
+const tick = setInterval(() => {
+  const ms = Date.now() - t0, frames = Math.floor(ms / 1000 * 24);
+  $('#loaderTc').textContent = `00:00:${String(Math.floor(frames / 24)).padStart(2, '0')}:${String(frames % 24).padStart(2, '0')}`;
+  if (ms >= LOAD_MS) { clearInterval(tick); $('#loader').classList.add('done'); $('.hero').classList.add('show'); }
+}, 40);
+
+/* ---- rotating role ---- */
+(function typer() {
+  let w = 0, c = 0, del = false; const el = $('#roleWord');
+  (function step() {
+    const word = DATA.roles[w];
+    el.textContent = word.slice(0, c);
+    if (!del && c === word.length) { del = true; return setTimeout(step, 1600); }
+    if (del && c === 0) { del = false; w = (w + 1) % DATA.roles.length; }
+    c += del ? -1 : 1;
+    setTimeout(step, del ? 45 : 90);
+  })();
+})();
+
+/* ---- theme ---- */
+try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+$('#themeBtn').onclick = () => {
+  const t = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
+  document.documentElement.dataset.theme = t;
+  try { localStorage.setItem('theme', t); } catch (e) {}
+};
+
+/* ---- scroll reveal + counters ---- */
+const io = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  e.target.classList.add('in');
+  e.target.querySelectorAll('[data-count]').forEach(b => {
+    const end = +b.dataset.count, s = performance.now();
+    (function f(t) { const k = Math.min(1, (t - s) / 1400); b.textContent = Math.round(end * (1 - Math.pow(1 - k, 3))); if (k < 1) requestAnimationFrame(f); })(s);
+  });
+  io.unobserve(e.target);
+}), { threshold: 0.15 });
+document.querySelectorAll('.reveal').forEach((el, i) => { el.style.transitionDelay = (el.classList.contains('card') ? (i % 3) * 0.1 : 0) + 's'; io.observe(el); });
+
+/* ---- filters ---- */
+$('#filters').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  document.querySelectorAll('#filters button').forEach(x => x.classList.toggle('on', x === b));
+  document.querySelectorAll('.card').forEach(c => c.classList.toggle('hidden', b.dataset.cat !== 'All' && c.dataset.cat !== b.dataset.cat));
+});
+
+/* ---- card tilt + modal ---- */
+document.querySelectorAll('.card').forEach(card => {
+  card.addEventListener('mousemove', e => {
+    const r = card.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    card.style.transform = `perspective(900px) rotateY(${x * 8}deg) rotateX(${-y * 8}deg) translateY(-6px)`;
+  });
+  card.addEventListener('mouseleave', () => card.style.transform = '');
+  const open = () => openModal(DATA.projects[card.dataset.i], +card.dataset.i);
+  card.addEventListener('click', open);
+  card.addEventListener('keydown', e => e.key === 'Enter' && open());
+});
+function showMedia(p, i, img) {
+  const m = $('#mMedia');
+  m.classList.toggle('reels', !img && !!p.reels);
+  if (!img && p.reels) m.innerHTML = p.reels.map(r => `<figure><iframe src="https://www.instagram.com/reel/${encodeURIComponent(r.id)}/embed" title="${esc(r.label)}" loading="lazy" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe></figure>`).join('');
+  else if (!img && p.youtube) m.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(p.youtube)}?rel=0" title="${esc(p.title)}" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>`;
+  else if (img || p.image) m.innerHTML = `<img src="${esc(img || p.image)}" alt="${esc(p.title)}" style="object-fit:contain">`;
+  else m.innerHTML = `<div class="bg" style="position:absolute;inset:0;${gradient(p)}">${shapes(i + 3)}</div>`;
+}
+function openModal(p, i) {
+  showMedia(p, i);
+  $('#mMeta').textContent = `${p.category} · ${p.year}`;
+  $('#mTitle').textContent = p.title;
+  $('#mBy').innerHTML = `${esc(p.by)} · <b>${esc(p.role)}</b>`;
+  $('#mDesc').innerHTML = p.description.map(d => `<p>${esc(d)}</p>`).join('');
+  const g = p.gallery || [];
+  $('#mGallery').style.display = g.length ? '' : 'none';
+  $('#mGallery').innerHTML = (p.youtube ? `<img src="https://i.ytimg.com/vi/${esc(p.youtube)}/hqdefault.jpg" data-video="1" alt="Play video" class="on">` : '') +
+    g.map(src => `<img src="${esc(src)}" alt="${esc(p.title)} still" loading="lazy">`).join('');
+  $('#mGallery').onclick = e => {
+    const t = e.target.closest('img'); if (!t) return;
+    $('#mGallery').querySelectorAll('img').forEach(x => x.classList.toggle('on', x === t));
+    showMedia(p, i, t.dataset.video ? null : t.getAttribute('src'));
+  };
+  $('#mTags').innerHTML = p.tags.map(t => `<span>${esc(t)}</span>`).join('');
+  $('#mLink').style.display = p.youtube ? '' : 'none';
+  if (p.youtube) $('#mLink').href = `https://youtu.be/${encodeURIComponent(p.youtube)}`;
+  $('#modal').classList.add('open');
+  $('.box').scrollTop = 0;
+}
+const closeModal = () => { $('#modal').classList.remove('open'); setTimeout(() => $('#mMedia').innerHTML = '', 400); };
+$('#mClose').onclick = closeModal;
+$('#modal').onclick = e => { if (e.target.id === 'modal') closeModal(); };
+addEventListener('keydown', e => e.key === 'Escape' && closeModal());
+
+/* ---- custom cursor ---- */
+const cur = $('.cursor'), dot = $('.cursor-dot');
+let mx = innerWidth / 2, my = innerHeight / 2, cx = mx, cy = my;
+addEventListener('mousemove', e => { mx = e.clientX; my = e.clientY; dot.style.transform = `translate(${mx - 3}px,${my - 3}px)`; });
+(function loop() {
+  cx += (mx - cx) * .15; cy += (my - cy) * .15;
+  const s = cur.offsetWidth / 2;
+  cur.style.transform = `translate(${cx - s}px,${cy - s}px)`;
+  requestAnimationFrame(loop);
+})();
+document.querySelectorAll('a, button').forEach(el => {
+  el.addEventListener('mouseenter', () => cur.classList.add('big'));
+  el.addEventListener('mouseleave', () => cur.classList.remove('big'));
+});
+document.querySelectorAll('.card').forEach(el => {
+  el.addEventListener('mouseenter', () => { cur.classList.add('big'); cur.textContent = 'VIEW'; });
+  el.addEventListener('mouseleave', () => { cur.classList.remove('big'); cur.textContent = ''; });
+});
+
+/* ---- hero parallax ---- */
+addEventListener('scroll', () => {
+  const y = scrollY;
+  if (y < innerHeight) $('#heroName').style.transform = `translateY(${y * .25}px)`;
+});
+</script>
+</body>
+</html>
